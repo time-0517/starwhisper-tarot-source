@@ -24,4 +24,8 @@ mystical starry UI design with OpenAI-based card interpretation.
 4. Run in Visual Studio
 
 ## 📸 Screenshots
-(Add your screenshots here)
+
+![Home](screenshots/home.png)
+![Draw](screenshots/draw.png)
+![Result](screenshots/result.png)
+
